@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pyiem
-  version: "1.29.0"
+  version: "1.30.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 341c55d7e433fcf864cfbf4eb6ab71fba1316dac3da60f13f29ed74936fc4d56
+  sha256: 5242743e77881b56be0eee6b55a50e007c1b8616a3c97238b202cba5fc2eff53
 
 build:
   number: 0
